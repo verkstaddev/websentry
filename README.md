@@ -1,6 +1,6 @@
 # websentry
 
-[![CI](https://github.com/auzzybuilds/websentry/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/websentry/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/websentry/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/websentry/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
